@@ -1,0 +1,10 @@
+# A maintainer has to approve every change. The last matching line counts.
+*                   @TwoPlayz
+
+# These decide what players trust. Add more maintainers above, but keep these few.
+/.github/           @TwoPlayz
+/registry.toml      @TwoPlayz
+/reviewed.toml      @TwoPlayz
+/advisories/        @TwoPlayz
+/games/             @TwoPlayz
+/packages/          @TwoPlayz
