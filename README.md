@@ -67,7 +67,7 @@ is any good.
   "Files" never starts. Make a policy that allows this event for `.github/workflows/files.yml` alone. That is
   safe there, because the workflow reads a list of names and never touches the files of the pull request.
 - `.github/patchbay-release.json`: address and SHA-256 hash of the Patchbay tool the workflows use. The sources of
-  Patchbay make this zip file with `scripts\registry-tool.ps1`.
+  [Patchbay](https://github.com/TwoPlayz/Patchbay-Launcher) make this zip file with `scripts\registry-tool.ps1`.
 
 If the workflow "Publish" is red in its last job, the website is up to date, but some versions had to
 be left out, mostly because their download is gone. The job `build` names them. Tell the author, or
