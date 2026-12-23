@@ -58,6 +58,8 @@ jobs:
         with:
           name: unsigned
           path: ${{ runner.temp }}/site
+      # GitHub leaves out empty folders, and without any mod this one is empty.
+      - run: New-Item -ItemType Directory -Force "$env:RUNNER_TEMP/site/v1/mods"
       - run: '& "$env:RUNNER_TEMP/tools/patchbay.exe" --home "$env:RUNNER_TEMP/patchbay" registry sign "$env:RUNNER_TEMP/site"'
         env:
           PATCHBAY_REGISTRY_SECRET_KEY: ${{ secrets.PATCHBAY_REGISTRY_SECRET_KEY }}
